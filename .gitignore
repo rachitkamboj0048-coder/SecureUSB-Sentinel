@@ -1,0 +1,16 @@
+# Logs
+*.log
+/var/log/secureusb/
+
+# Runtime state
+/var/run/secureusb*
+
+# Sandbox data
+/var/lib/secureusb/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
